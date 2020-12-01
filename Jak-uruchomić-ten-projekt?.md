@@ -5,12 +5,14 @@ Możesz go pobrać tutaj: https://git-scm.com/downloads.
 Po instalacji zresetuj komputer.
 
 Dla wygodniejszej pracy możesz zainstalować też GitHub Desktop: https://desktop.github.com/.
+<br/><br/>
 
 ### 2. Musisz mieć zainstalowany **Node.js** w wersji **14.15.1**.
 
 Możesz go pobrać tutaj: https://nodejs.org/en/.
 
 Po instalacji zresetuj komputer.
+<br/><br/>
 
 ### 3. Sklonuj to repozytorium.
 
@@ -25,10 +27,12 @@ Jeśli masz GitHub Desktop:
 Jeśli nie masz GiHub Desktop:
 1. Otwórz wiersz poleceń w lokalizacji gdzie ma być zapisany projekt
 2. Wykonaj polecenie `git clone https://github.com/lotego-co-godo/operator-console.git`
+<br/><br/>
 
 ### 4. Zainstaluj pakiety zależne
 
 Możesz to zrobić, wykonując polecenie `npm install` **wewnątrz folderu projektu**.
+<br/><br/>
 
 ### 5. Uruchom aplikacje
 
