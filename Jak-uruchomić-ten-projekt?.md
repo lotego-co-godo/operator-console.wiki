@@ -7,14 +7,14 @@ Po instalacji zresetuj komputer.
 Dla wygodniejszej pracy możesz zainstalować też GitHub Desktop: https://desktop.github.com/.
 <br/><br/>
 
-### 2. Musisz mieć zainstalowany **Node.js** w wersji **14.15.1**.
+### 2. Musisz mieć zainstalowany **Node.js** w wersji **14.15.1**
 
 Możesz go pobrać tutaj: https://nodejs.org/en/.
 
 Po instalacji zresetuj komputer.
 <br/><br/>
 
-### 3. Sklonuj to repozytorium.
+### 3. Sklonuj to repozytorium
 
 Jeśli masz GitHub Desktop:
 1. Otwórz GitHub Desktop
