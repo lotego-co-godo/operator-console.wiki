@@ -1,4 +1,4 @@
-### 1. Musisz mieć zainstalowany **git**. 
+### 1. Musisz mieć zainstalowany **git**
 
 Możesz go pobrać tutaj: https://git-scm.com/downloads. 
 
