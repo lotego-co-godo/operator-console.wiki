@@ -22,7 +22,7 @@ Możesz to zrobić przy użyciu GitHub Desktop. Po lewej stronie znajdziesz list
 <br/><br/>
 
 ### 6. Prześlij swoje zmiany do naszego repozytorium
-Możesz to zrobić naciskając przycisk Push origin w GitHub Desktop.
+Możesz to zrobić naciskając przycisk _Push origin_ w GitHub Desktop.
 <br/><br/>
 
 ### 7. Utwórz Pull Request
