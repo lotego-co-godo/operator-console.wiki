@@ -7,12 +7,14 @@ Wejdź w zakładkę [Pull requests](https://github.com/lotego-co-godo/operator-c
 <br/><br/>
 
 ### 2. Wejdź w zakładkę Files changed
+<br/>
 
 ### 3. Przejrzyj uważnie każdy z plików
 
 Jeżeli widzisz coś, co można by poprawić lub czegoś nie rozumiesz, możesz dodać komentarz, klikając na niebieski plus (+), który wyświetla się po najechaniu na daną linijkę. Możesz także przytrzymać przycisk, by wybrać wiele linijek.
 
 **Nie akceptuj kodu, którego nie rozumiesz! Jeśli nie rozumiesz choć jednej linijki, to zadaj pytanie!**
+<br/><br/>
 
 ### 4. Zakończ review
 
